@@ -1,0 +1,87 @@
+.Inimg {
+
+    width: 130px;
+}
+
+.ic {
+    margin-right: 10px;
+    font-size: 20px;
+    font-family: cursive;
+}
+
+.story {
+    height: 80px;
+}
+
+.dp {
+    height: 40px;
+
+}
+
+.Pimg {
+    width: 400px;
+}
+
+.sug .dp {
+    height: 30px;
+}
+
+.sug h5 {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.btt {
+    border: none !important;
+    background-color: transparent !important
+}
+
+.btt:active,
+.btt:focus {
+    color: rgba(0, 0, 0, 0.751) !important;
+    border: 2px solid rgba(0, 0, 0, 0.751) !important;
+    border-radius: 5px;
+
+}
+
+.btt.active {
+    color: rgba(0, 0, 0, 0.751) !important;
+    border: 2px solid rgba(0, 0, 0, 0.751) !important;
+    border-radius: 5px;
+}
+
+.gradient-border {
+    width: 77px;
+    height: 77px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: linear-gradient(45deg, #ff00ff, #ff6600, #ffcc00);
+    border: 3px;
+    padding: 10px;
+    margin: 6px;
+}
+
+.gradient-bordermyp {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: linear-gradient(45deg, #ff00ff, #ff6600, #ffcc00);
+}
+
+.stdp{
+    height: 70px ;
+    
+}
+
+.ihov:hover{
+    background-color: rgba(128, 128, 128, 0.266);
+}
+
+.heart:active, .heart:focus{
+    background-color: red;
+}

@@ -1,0 +1,277 @@
+{
+    "posts": [
+        {
+            "id": "p101",
+            "username": "pixel_art_daily",
+            "userImage": "https://i.pravatar.cc/150?u=p101",
+            "location": "Digital Space",
+            "postImage": "https://picsum.photos/id/232/600/600",
+            "caption": "Exploring the beauty of minimalist design. Less is more! #design #reactjs",
+            "likes": {
+                "count": "1.24k",
+                "recentLike": "coder_js"
+            },
+            "shares": {
+                "count": 45
+            },
+            "comments": [
+                {
+                    "id": "c1",
+                    "username": "tech_guru",
+                    "text": "This looks incredibly clean!"
+                },
+                {
+                    "id": "c2",
+                    "username": "frontend_dev",
+                    "text": "Love the color palette."
+                }
+            ],
+            "timestamp": "2026-02-13T10:30:00Z",
+            "isLiked": false
+        },
+        {
+            "id": "p102",
+            "username": "travel_bug",
+            "userImage": "https://i.pravatar.cc/150?u=p102",
+            "location": "Swiss Alps",
+            "postImage": "https://picsum.photos/id/10/600/600",
+            "caption": "Waking up to this view is a dream come true. 🏔️",
+            "likes": {
+                "count": 856,
+                "recentLike": "wanderlust_king"
+            },
+            "shares": {
+                "count": 122
+            },
+            "comments": [
+                {
+                    "id": "c3",
+                    "username": "nature_lover",
+                    "text": "Take me there right now!"
+                }
+            ],
+            "timestamp": "2026-02-14T08:15:00Z",
+            "isLiked": true
+        },
+        {
+            "id": "p103",
+            "username": "foodie_vibes",
+            "userImage": "https://i.pravatar.cc/150?u=p103",
+            "location": "Naples, Italy",
+            "postImage": "https://picsum.photos/id/429/600/600",
+            "caption": "Authentic Neapolitan pizza. You can't beat the classics. 🍕🇮🇹",
+            "likes": {
+                "count": "3.20k",
+                "recentLike": "chef_mario"
+            },
+            "shares": {
+                "count": 310
+            },
+            "comments": [
+                {
+                    "id": "c4",
+                    "username": "pizza_fanatic",
+                    "text": "The crust looks perfect!"
+                },
+                {
+                    "id": "c5",
+                    "username": "traveler_joe",
+                    "text": "Which pizzeria is this??"
+                }
+            ],
+            "timestamp": "2026-02-14T12:45:00Z",
+            "isLiked": false
+        },
+        {
+            "id": "p104",
+            "username": "urban_explorer",
+            "userImage": "https://i.pravatar.cc/150?u=p104",
+            "location": "Tokyo, Japan",
+            "postImage": "https://picsum.photos/id/1037/600/600",
+            "caption": "Neon nights and city lights. Tokyo is on another level. 🌃✨",
+            "likes": {
+                "count": "5.42k",
+                "recentLike": "cyberpunk_2026"
+            },
+            "shares": {
+                "count": 890
+            },
+            "comments": [
+                {
+                    "id": "c6",
+                    "username": "neon_dreamer",
+                    "text": "Cyberpunk vibes for sure."
+                }
+            ],
+            "timestamp": "2026-02-14T15:20:00Z",
+            "isLiked": true
+        },
+        {
+            "id": "p105",
+            "username": "fit_life_26",
+            "userImage": "https://i.pravatar.cc/150?u=p105",
+            "location": "Gold's Gym",
+            "postImage": "https://picsum.photos/id/1070/600/600",
+            "caption": "Consistency over intensity. Keep showing up. 💪 #fitnessmotivation",
+            "likes": {
+                "count": 943,
+                "recentLike": "gym_shark_99"
+            },
+            "shares": {
+                "count": 12
+            },
+            "comments": [
+                {
+                    "id": "c7",
+                    "username": "beast_mode",
+                    "text": "Let's gooo! Get that gains."
+                },
+                {
+                    "id": "c8",
+                    "username": "healthy_jen",
+                    "text": "Inspiring as always."
+                }
+            ],
+            "timestamp": "2026-02-14T18:00:00Z",
+            "isLiked": false
+        }
+    ],
+    
+        "profiles": [
+            {
+                "id": "u1",
+                "username": "dany_00011",
+                "fullName": "Digital Canvas",
+                "profileImage": "https://i.pravatar.cc/150?u=u1",
+                "bio": "Daily dose of minimalism and pixels. 🎨",
+                "followers": 12400,
+                "following": 150,
+                "hasStory": true,
+                "isFollowing": true
+            }],
+
+        "Suggestions": [
+            
+            {
+                "id": "u6",
+                "username": "tech_reviews_pro",
+                "fullName": "David Chen",
+                "profileImage": "https://i.pravatar.cc/150?u=u6",
+                "bio": "Unboxing the future. 📱💻",
+                "followers": 105000,
+                "following": 55,
+                "hasStory": true,
+                "isFollowing": true
+            },
+            {
+                "id": "u7",
+                "username": "nature_shotz",
+                "fullName": "Emma Woods",
+                "profileImage": "https://i.pravatar.cc/150?u=u11",
+                "bio": "Capturing the wild. 🌲📸",
+                "followers": 2100,
+                "following": 1100,
+                "hasStory": false,
+                "isFollowing": false
+            },
+            {
+                "id": "u8",
+                "username": "coder_js",
+                "fullName": "Ryan Gossling",
+                "profileImage": "https://i.pravatar.cc/150?u=u8",
+                "bio": "Turning coffee into React components. ☕⚛️",
+                "followers": 4500,
+                "following": 90,
+                "hasStory": true,
+                "isFollowing": true
+            },
+            {
+                "id": "u9",
+                "username": "minimalist_home",
+                "fullName": "Sophie Loft",
+                "profileImage": "https://i.pravatar.cc/150?u=u9",
+                "bio": "Interior design & cozy spaces. 🏠✨",
+                "followers": 12800,
+                "following": 400,
+                "hasStory": false,
+                "isFollowing": false
+            },
+            {
+                "id": "u10",
+                "username": "guitar_jamz",
+                "fullName": "Leo Hendrix",
+                "profileImage": "https://i.pravatar.cc/150?u=u10",
+                "bio": "Strings and Soul. 🎸🎼",
+                "followers": 7300,
+                "following": 600,
+                "hasStory": true,
+                "isFollowing": false
+            }
+        ],
+        "stories": [
+    {
+      "id": "1",
+      "username": "pixel_art_daily",
+      "profileImage": "https://i.pravatar.cc/150?u=u25",
+      "storyContent": "https://picsum.photos/id/100/1080/1920",
+      "type": "image",
+      "isUnread": true,
+      "timestamp": "2026-02-16T08:00:00Z"
+    },
+    {
+      "id": "2",
+      "username": "travel_bug",
+      "profileImage": "https://i.pravatar.cc/150?u=u2",
+      "storyContent": "https://picsum.photos/id/1015/1080/1920",
+      "type": "image",
+      "isUnread": true,
+      "timestamp": "2026-02-16T07:30:00Z"
+    },
+    {
+      "id": "3",
+      "username": "urban_explorer",
+      "profileImage": "https://i.pravatar.cc/150?u=u4",
+      "storyContent": "https://picsum.photos/id/1039/1080/1920",
+      "type": "image",
+      "isUnread": true,
+      "timestamp": "2026-02-16T06:45:00Z"
+    },
+    {
+      "id": "4",
+      "username": "tech_reviews_pro",
+      "profileImage": "https://i.pravatar.cc/150?u=u6",
+      "storyContent": "https://picsum.photos/id/160/1080/1920",
+      "type": "image",
+      "isUnread": false,
+      "timestamp": "2026-02-16T05:20:00Z"
+    },
+    {
+      "id": "5",
+      "username": "coder_js",
+      "profileImage": "https://i.pravatar.cc/150?u=u8",
+      "storyContent": "https://picsum.photos/id/180/1080/1920",
+      "type": "image",
+      "isUnread": true,
+      "timestamp": "2026-02-16T09:10:00Z"
+    },
+    {
+      "id": "6",
+      "username": "guitar_jamz",
+      "profileImage": "https://i.pravatar.cc/150?u=u10",
+      "storyContent": "https://picsum.photos/id/1082/1080/1920",
+      "type": "image",
+      "isUnread": true,
+      "timestamp": "2026-02-16T04:00:00Z"
+    },
+    {
+      "id": "7",
+      "username": "foodie_vibes",
+      "profileImage": "https://i.pravatar.cc/150?u=u3",
+      "storyContent": "https://picsum.photos/id/425/1080/1920",
+      "type": "image",
+      "isUnread": false,
+      "timestamp": "2026-02-15T23:00:00Z"
+    }
+  ]
+    
+}
